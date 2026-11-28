@@ -1,6 +1,6 @@
 # YouTube Video Intelligence MCP Server
 
-An MCP server that lets an AI client (for example Claude) work with YouTube through the **official YouTube Data API v3**. It can:
+An MCP server that lets an AI client (for example ,  Claude) work with YouTube through the **official YouTube Data API v3**. It can:
 
 - find videos and channels similar to one you name,
 - recommend videos from your own likes, subscriptions and playlists,
