@@ -39,7 +39,7 @@ erDiagram
 ```
 
 Notes:
-- FR-2 finds candidate channels through a video search, so it uses the same `searches` rows as FR-1.
+- FR-2 finds candidate  channels through a video search, so it uses the same `searches` rows as FR-1.
 - `quota_usage` has one row per Pacific-time day. It is the only table that is never expired ([[Quota]]).
 - `prune` runs at startup and deletes rows older than their limit.
 
