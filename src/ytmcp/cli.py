@@ -50,7 +50,7 @@ def _parser() -> argparse.ArgumentParser:
         help="also allow creating playlists (needed once, before the first create_playlist)",
     )
     actions.add_parser("status", help="show whether you are signed in")
-    actions.add_parser("logout", help="sign out and remove the saved login")
+    actions.add_parser("logout", help="sign out and remove the saved login!")
     playlist = commands.add_parser("playlist", help="playlist proposals")
     steps = playlist.add_subparsers(dest="action", required=True)
     confirm = steps.add_parser("confirm", help="confirm a proposal so create_playlist can use it")
@@ -59,7 +59,7 @@ def _parser() -> argparse.ArgumentParser:
     quota_actions = quota.add_subparsers(dest="action", required=True)
     quota_actions.add_parser("status", help="show units used, left and when the quota resets")
     commands.add_parser("serve", help="start the MCP server (same as python -m ytmcp.server)")
-    commands.add_parser("local-check", help="build, lint, tests and a server check (SK-2)")
+    commands.add_parser("local-check", help="build, lint with tests and a server check (SK-2)")
     return parser
 
 
