@@ -36,6 +36,7 @@ Brain for the YouTube Video MCP Server. Organised with PARA.
 - [[Glossary]]
 - [[Skill Evaluations]]
 - [[Architecture Overview]]
+- [[Codebase Guide]]
 - [[User Guide]]
 - [[Tool Reference]]
 

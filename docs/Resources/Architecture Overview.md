@@ -1,6 +1,6 @@
 # Architecture Overview
 
-One page to explain the whole server, for the viva. It describes the **final design**, after the cleanup and the features in [[Refactor and Feature Plan]]. Items marked (planned) do not exist yet. Today's layout is in [[Architecture]]; the detailed diagrams are in [[Design Components]], [[Design Classes]], [[Design Sequences]] and [[Design Data]].
+One page to explain the whole server, for the viva. It describes the design as built, after the cleanup and the features in [[Refactor and Feature Plan]]. The file-by-file onboarding guide is [[Codebase Guide]]; the detailed diagrams are in [[Design Components]], [[Design Classes]], [[Design Sequences]] and [[Design Data]].
 
 ## What it is
 A local MCP server. An AI client (Claude and similar) calls its tools. The server answers using the official YouTube Data API, and, for a user's own data, the user's Google login. It runs on the user's computer and talks to the client over stdio.
@@ -33,12 +33,12 @@ Two interfaces in the providers: **VideoProvider** for public data (API key) and
 | File | Job |
 |---|---|
 | server.py | Registers the MCP tools, and asks the user to confirm a playlist |
-| cli.py | The terminal commands: auth, playlist confirm, quota status, serve, local-check (some planned) |
-| config.py (planned) | Reads settings, builds the provider, the account, the store and the auth service |
-| tools.py (planned) | Checks arguments, formats results, turns errors into code, message, remediation |
+| cli.py | The terminal commands: auth, playlist confirm, quota status, serve, local-check |
+| config.py | Reads settings, builds the provider, the account, the store and the auth service |
+| tools.py | Checks arguments, formats results, turns errors into code, message, remediation |
 | services: similar_videos, similar_channels | FR-1 and FR-2: find, then rank |
 | services: playlists | FR-5: propose, then create after a person confirms |
-| services: recommendations, engagement (planned) | FR-3 and FR-4 |
+| services: recommendations, engagement | FR-3 and FR-4 |
 | similarity.py | Scoring for videos, channels and taste profiles (TF-IDF plus other signals) |
 | playlist_planner.py | Checks playlist settings and chooses the videos. Pure rules |
 | proposals.py | A saved playlist plan with a hash and a 15 minute expiry |
@@ -48,7 +48,7 @@ Two interfaces in the providers: **VideoProvider** for public data (API key) and
 | providers: caching | Wraps a provider and answers repeats from the database |
 | providers: fixture | Sample data for tests and local checks |
 | auth | Google sign-in (PKCE, local redirect), token storage in the OS keyring |
-| database.py (planned name) | The SQLite file: cached data, the quota count, the proposals |
+| database.py | The SQLite file: cached data, the quota count, the proposals |
 | models.py, errors.py, ids.py, durations.py | Plain data, errors with codes, ID parsing, time parsing |
 
 ## Walkthrough 1: find similar videos
