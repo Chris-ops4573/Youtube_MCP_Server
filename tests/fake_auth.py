@@ -19,6 +19,7 @@ class MemoryKeyring:
         return self.items.get((service, username))
 
     def set_password(self, service, username, password):
+        
         self.items[(service, username)] = password
 
     def delete_password(self, service, username):
