@@ -1,5 +1,4 @@
 import pytest
-
 from fake_auth import (
     GOOD_TOKEN_BODY,
     FakeReceiver,
