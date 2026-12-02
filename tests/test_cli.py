@@ -1,4 +1,5 @@
 import pytest
+
 from fake_auth import (
     GOOD_TOKEN_BODY,
     FakeReceiver,
@@ -7,9 +8,12 @@ from fake_auth import (
     make_token,
 )
 
+from ytmcp import proposals
 from ytmcp.auth import AuthService, TokenStore
 from ytmcp.cli import main
+from ytmcp.database import Database
 from ytmcp.errors import OAuthConfigError
+from ytmcp.proposals import Proposal, ProposalStore, ProposedVideo, content_hash
 
 
 def run(argv, queue=None, token=None, respond=None):
@@ -115,11 +119,6 @@ def test_login_with_write_asks_for_write_access_and_says_so():
 # --- playlist confirm (FR-5.5) ---------------------------------------------------------------------------
 
 
-import pytest
-
-from ytmcp import proposals
-from ytmcp.database import Database
-from ytmcp.proposals import Proposal, ProposalStore, ProposedVideo, content_hash
 
 NOW = 1_000_000.0
 
