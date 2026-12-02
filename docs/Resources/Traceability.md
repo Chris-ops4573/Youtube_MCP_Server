@@ -38,6 +38,7 @@ Requirement -> code -> test -> note (SE-5). Fill in Issue/PR as you go.
 | SK-3 (brain-ingest, brain-refine, brain-query) | `.claude/skills/brain-*/`, `scripts/brain.py` | `tests/test_brain.py` | [[Brain]] | |
 | SK-4 (valid SKILL.md, cites a note), TQ-7 (evals) | `scripts/brain.py check`, `.claude/skills/*/evals.md` | `tests/test_brain.py` | [[Skill Evaluations]] | |
 | TQ-8 (defect log) | `docs/Projects/Defect Log.md` | the regression test named in each row | [[Defect Log]] | |
+| TQ-1 to TQ-6 (unit, integration, system, negative, security tests; fixtures only; 80% coverage) | `tests/`, `.github/workflows/ci.yml` | `tests/` (874 tests, plan in [[Testing]]) | [[Testing]] | |
 | CI validates notes and skills (SRS section 6) | `.github/workflows/ci.yml` | CI step `Validate brain notes and skills` | [[Brain]] | |
 | SE-2 (design docs, UML, ER) | docs only | n/a | [[Design Document]], [[Design Components]], [[Design Classes]], [[Design Sequences]], [[Design Data]] | |
 | SE-3 (ADRs cite notes) | `docs/adr/` | n/a | every ADR is listed in the [[Index]] | |
