@@ -94,4 +94,4 @@ The project's notes live in `docs/` (an Obsidian vault): start with `docs/Index.
 - Quota is checked before work starts, so a request that cannot finish is refused early.
 
 ## Known limits
-Not built, by decision: scheduled live-API tests, Windows and macOS CI, and automated performance checks. YouTube does not share watch history, so nothing here uses it. See `docs/Projects/Refactor and Feature Plan.md` for the full list.
+Not built, by decision: scheduled live-API tests, Windows and macOS CI, and automated performance checks. YouTube does not share watch history, so nothing here uses it. See `docs/Archive/Refactor and Feature Plan.md` for the full list.

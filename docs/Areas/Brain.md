@@ -8,7 +8,7 @@ The Obsidian vault in `docs/` is the project's memory. Agents read it before wor
 | `Projects/` | Work with a stage or an end date | [[Stage 2 Review]], [[Development Plan]] |
 | `Areas/` | Ongoing parts of the system we keep up to date | [[Architecture]], [[Auth]], [[Cache]] |
 | `Resources/` | Reference material | [[Requirements]], [[Glossary]], [[Traceability]] |
-| `Archive/` | Finished or out-of-date notes (move here, do not delete) | empty so far |
+| `Archive/` | Finished or out-of-date notes (move here, do not delete) | [[Refactor and Feature Plan]] (finished) |
 | `adr/` | One note per design decision | [[ADR-001 Provider interface]] |
 
 ## Rules every note follows
