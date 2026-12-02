@@ -113,7 +113,8 @@ def test_file_database_uses_wal_and_survives_reopen(tmp_path):
 
 
 def test_quota_survives_restart(tmp_path):
-    day = lambda: date(2026, 11, 22)
+    def day():
+        return date(2026, 11, 22)
     first = QuotaTracker(reserve=0, today=day, cache=Database(tmp_path / "c.db"))
     first.record("search.list")
     second = QuotaTracker(reserve=0, today=day, cache=Database(tmp_path / "c.db"))
