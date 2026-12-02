@@ -29,6 +29,7 @@ the Brain for the YouTube Video MCP Server. Organised with PARA.
 - [[Design Classes]]
 - [[Design Sequences]]
 - [[Design Data]]
+- [[Design Document]]
 
 ## Resources
 - [[Requirements]]
@@ -36,6 +37,7 @@ the Brain for the YouTube Video MCP Server. Organised with PARA.
 - [[Glossary]]
 - [[Skill Evaluations]]
 - [[Architecture Overview]]
+- [[Codebase Guide]]
 - [[User Guide]]
 - [[Tool Reference]]
 
