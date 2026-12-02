@@ -1,6 +1,6 @@
 # Index
 
-Brain for the YouTube Video MCP Server. Organised with PARA.
+the Brain for the YouTube Video MCP Server. Organised with PARA.
 
 ## Projects
 - [[Stage 1 Review]]
