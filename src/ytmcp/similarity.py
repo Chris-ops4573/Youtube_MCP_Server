@@ -2,7 +2,7 @@
 
 YouTube has no "related videos" or "related channels" endpoint, so similarity is
 computed locally from metadata. Everything here is a pure function over `Video`
-and `Channel` objects: no API calls, no quota, fully deterministic.
+and `Channel` objects: no API calls, no quota, fully deterministic
 """
 
 import re
