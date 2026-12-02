@@ -9,7 +9,6 @@ Brain for the YouTube Video MCP Server. Organised with PARA.
 - [[Stage 4 Checklist]]
 - [[Development Plan]]
 - [[Defect Log]]
-- [[Refactor and Feature Plan]]
 
 ## Areas
 - [[Architecture]]
@@ -29,6 +28,10 @@ Brain for the YouTube Video MCP Server. Organised with PARA.
 - [[Design Classes]]
 - [[Design Sequences]]
 - [[Design Data]]
+- [[Design Document]]
+
+## Archive
+- [[Refactor and Feature Plan]]
 
 ## Resources
 - [[Requirements]]
@@ -36,6 +39,7 @@ Brain for the YouTube Video MCP Server. Organised with PARA.
 - [[Glossary]]
 - [[Skill Evaluations]]
 - [[Architecture Overview]]
+- [[Codebase Guide]]
 - [[User Guide]]
 - [[Tool Reference]]
 

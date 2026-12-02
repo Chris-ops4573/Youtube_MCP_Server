@@ -3,7 +3,7 @@
 Stage 3 = Build and test. Deliverables from the SRS (section 6): tests, video-to-playlist, defect log. The plan that guided the work is [[Refactor and Feature Plan]]; the order of features is in [[Development Plan]].
 
 ## Deliverables
-- [x] Tests (TQ-1 to TQ-6): 858 tests using fixtures only, coverage 97.97% (the gate is 80%), run in CI with lint. See [[Testing]]
+- [x] Tests (TQ-1 to TQ-6): 874 tests using fixtures only, coverage 98% (the gate is 80%), run in CI with lint. See [[Testing]]
 - [x] `video-to-playlist` skill (SK-1): `.claude/skills/video-to-playlist/`, see [[Playlist]]
 - [x] The brain skills and local-check were judged by a person on 2026-11-26; the `video-to-playlist` skill was run for real (terminal confirmation and decline both pass); the case that needs a client that asks the user is not run: see [[Skill Evaluations]]
 - [x] Defect log (TQ-8): [[Defect Log]]
@@ -39,11 +39,12 @@ The full row-by-row trace to code and tests is in [[Traceability]].
 - **Not built, by decision:** scheduled live tests (TQ-5), Windows and macOS CI (SRS 5.4) and automated performance checks (SRS 5.1). Manual real measurements so far: similar videos about 2.4 s cold and 1.3 s warm; similar channels about 11 s cold; a playlist proposal about 1.4 s.
 - Near-duplicate re-uploads of the same video can both appear in similar videos.
 - The quota check is cautious: it counts the full cost even when the cache could answer some of it.
-- Only the newest 500 likes (engagement) or 250 likes (recommendations) are read, and the output says when that cuts off a period.
+- Only the newest 500 likes are read, by both recommendations and engagement ([[ADR-021 One account-reading cap for all tools]]), and the output says when that cuts off a period.
 - A client that answers questions automatically looks like a person to the server, so the confirmation is only as strong as the client.
 - The newer MCP protocol version has no questions to the user, so there the confirmation always uses the terminal command.
 - The terminal confirmation was tried in a real terminal with a real client, which cannot ask the user a question. A client that does ask has not been tried. The decline case of the `video-to-playlist` skill passed.
-- Most recommendations are Shorts when most of a person's likes are Shorts. A minimum length for recommendations is possible later; it was not asked for.
+- Recommendations leave out live videos and videos under 3 minutes by default, and weak matches are flagged (D-14). A person whose likes are mostly Shorts gets fewer results.
+- Real-account checks of the fixes D-12 to D-15 are still to be done by a person.
 
 ## Skill evaluation status
 Four skills were first checked by the assistant that wrote them (Stage 2), and again in Stage 3 with a person reading and judging the results. `video-to-playlist` was run with a real client for the terminal route and the decline case, and both passed; its client-question case cannot be tried with that client. The SRS wants a human to review AI-generated work (section 5.5): see [[Skill Evaluations]].
@@ -53,3 +54,15 @@ Four skills were first checked by the assistant that wrote them (Stage 2), and a
 2. Nothing else is open for the TBDs: the unit costs (TBD-8) and the team details (TBD-7) are done.
 3. Delete the private test playlists left on YouTube from the real tests.
 4. Work through [[Stage 4 Checklist]].
+
+## Stage 3 submission checklist
+What the testing submission asks for, and where each item is. The paths follow the SRS layout, so they differ from the generic names in the handout.
+
+| Required | Where it is |
+|---|---|
+| `tests/`: unit, integration, system (FR-1 to FR-5), negative and security tests, using fixtures and fakes | `tests/`, 874 tests, grouped by kind in [[Testing]] |
+| Testing plan, test cases, execution results, skill evaluation results | [[Testing]] (plan, cases, results) and [[Skill Evaluations]] |
+| Product-specific skill with its test results | `.claude/skills/video-to-playlist/SKILL.md` and its `evals.md`; results in [[Skill Evaluations]] |
+| Defect log with regression tests | [[Defect Log]] (D-1 to D-15) |
+| Traceability matrix | [[Traceability]] |
+| Stage 3 review note in the vault | this note |
