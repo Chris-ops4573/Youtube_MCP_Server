@@ -4,7 +4,7 @@ Design document 2 of 4 (SE-2). Class diagrams of what exists in the code .
 Back to [[Design Components]].
 
 ## Providers, cache and data
-`CachingProvider` wraps another provider and has the same interface, so services cannot tell them apart ([[ADR-005 SQLite cache]]).
+`CachingProvider` wraps another provider and has the same interface, so services cannot tell them part ([[ADR-005 SQLite cache]]).
 
 ```mermaid
 classDiagram
