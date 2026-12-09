@@ -1,6 +1,6 @@
 # Design Classes
 
-Design document 2 of 4 (SE-2). Class diagrams of what exists in the code today.
+Design document 2 of 4 (SE-2). Class diagrams of what exists in the code .
 Back to [[Design Components]].
 
 ## Providers, cache and data
